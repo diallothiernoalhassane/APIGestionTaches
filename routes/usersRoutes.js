@@ -10,8 +10,8 @@ router.post('/users',usersControllers.ajoutUser);
 router.post('/login',usersControllers.loginUser)
 
 // Les autres routes:
-router.get('/users',auth,role,usersControllers.getUsers);
-router.get('/users/:id',auth,role,usersControllers.getUserById);
+router.get('/users',/*auth,role,*/usersControllers.getUsers);
+router.get('/users/:id'/*,auth,role*/,usersControllers.getUserById);
 router.post('/users/:id',auth,usersControllers.modifierUser);
 router.delete('/users/:id',auth,role,usersControllers.supprimerUser);
 
